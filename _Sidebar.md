@@ -10,7 +10,7 @@
 ### Mx2 Grafana Implementation
 
 * [🧊 Connect to ArgonCube](https://github.com/rvizarreta/Mx2_SlowControlsDisplay/wiki/Connect-Argon-Cube)
-* [📖 Continuous Monitoring in DevOps](https://github.com/rvizarreta/PhD_HEP_Repo/wiki/Continuous-Monitoring-in-DevOps)
-* [💾 Getting Started with InfluxDB](https://github.com/rvizarreta/PhD_HEP_Repo/wiki/Influx-DB)
-* [🐍 Send Data to InfluxDB Using Python](https://github.com/rvizarreta/PhD_HEP_Repo/wiki/Send-to-Influx-DB-with-Python)
-* [⚙️ Grafana Installation](https://github.com/rvizarreta/PhD_HEP_Repo/wiki/Grafana-Installation)
+* [📖 Continuous Monitoring in DevOps](https://github.com/rvizarreta/Mx2_SlowControlsDisplay/wiki/Continuous-Monitoring-in-DevOps)
+* [💾 Getting Started with InfluxDB](https://github.com/rvizarreta/Mx2_SlowControlsDisplay/wiki/Influx-DB)
+* [🐍 Send Data to InfluxDB Using Python](https://github.com/rvizarreta/Mx2_SlowControlsDisplay/wiki/Send-to-Influx-DB-with-Python)
+* [⚙️ Grafana Installation](https://github.com/rvizarreta/Mx2_SlowControlsDisplay/wiki/Grafana-Installation)
