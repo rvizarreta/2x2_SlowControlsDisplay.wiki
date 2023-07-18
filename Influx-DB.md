@@ -13,13 +13,13 @@ InfluxDB is a time-series database for tracking real-time data from operations m
 * **Field:** Contains __field_ and __value_ columns. The former represent the name of the field and the later its value.
 * **Tags:** Additional information stored as strings and metadata.
 
-## Basic commands:
-The last version of InfluxDB allows you to use a UI interface to create and manage buckets. Because that is out of the scope of our desired implementation, we will focus only on the basic shell commands as explained [here](https://www.youtube.com/watch?v=Vq4cDIdz_M8). However, notice that for creating a new bucket you will have to use the UI interface as explained in the documentation. I couldn't find a way to use the terminal for that.
+## Basic commands for V1:
+The last version of InfluxDB allows you to use a UI interface to create and manage buckets. Because that is out of the scope of our desired implementation, we will focus only on the basic shell commands as explained [here](https://www.youtube.com/watch?v=Vq4cDIdz_M8) for InfluxDB version 1. 
 
 To open the InfluxDB shell (assuming you already started a influxDB session using `Influxd`):
 
 ```bash
-influx v1 shell
+influx 
 ```
 
 Show buckets (databases):
@@ -27,7 +27,12 @@ Show buckets (databases):
 show databases
 ```
 
-Use bucket named 'datatest':
+Show measurements (tables):
+```bash
+show measurements
+```
+
+Use bucket (database) named 'datatest':
 ```bash
 use datatest
 ```
@@ -43,3 +48,17 @@ See all elements from cpu:
 ```bash
 select * from cpu
 ```
+
+Drop measurements from 'table' cpu:
+```bash
+drop measurement cpu
+```
+
+Select with filter
+```bash
+select * from cpu where host='node 2'
+select * from cpu where time >= now() - 5m
+```
+
+
+
