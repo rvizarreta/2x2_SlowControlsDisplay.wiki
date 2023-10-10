@@ -6,8 +6,9 @@
 * [👾 Terminal Pro Tips](https://github.com/rvizarreta/PhD_HEP_Repo/wiki/Terminal-Pro-Tips)
 * [☁️ Run Jupyter on GPVM](https://github.com/rvizarreta/PhD_HEP_Repo/wiki/Run-Jupyter-on-GPVM)
 * [🥏 Edit Files on VSCode](https://github.com/rvizarreta/PhD_HEP_Repo/wiki/Edit-Files-on-VSCode)
+* [🦈 Docker Basics](https://github.com/rvizarreta/PhD_HEP_Repo/wiki/Docker-Basics)
 
-### Mx2 Grafana Implementation
+### 2x2 Remote Control Implementation
 
 * [🧊 Connect to ArgonCube](https://github.com/rvizarreta/Mx2_SlowControlsDisplay/wiki/Connect-Argon-Cube)
 * [📖 Continuous Monitoring in DevOps](https://github.com/rvizarreta/Mx2_SlowControlsDisplay/wiki/Continuous-Monitoring-in-DevOps)
