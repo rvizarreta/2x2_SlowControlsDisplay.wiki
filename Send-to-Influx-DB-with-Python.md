@@ -6,9 +6,9 @@ from datetime import datetime
 
 Setup database
 ```python
-client = InfluxDBClient('localhost', 8086, 'MPODs')
-client.create_database('MPODs')
-client.switch_database('MPODs')
+client = InfluxDBClient('localhost', 8086, 'test_db')
+client.create_database('test_db')
+client.switch_database('test_db')
 client.get_list_database()
 ```
 
