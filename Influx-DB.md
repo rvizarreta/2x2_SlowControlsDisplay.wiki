@@ -3,6 +3,33 @@ InfluxDB is a time-series database for tracking real-time data from operations m
 1. To install Influx-DB follow [this](https://docs.influxdata.com/influxdb/v2.7/install/) procedure.
 2. To instal Influc-CLI follow [this](https://docs.influxdata.com/influxdb/v2.7/tools/influx-cli/) procedure. This allows you to _interact with and manage your InfluxDB instance. Write and query data, generate InfluxDB templates, export data, and more_.
 
+To install InfluxDB on the GPVM of our insterest we need to use one of the three known methods for installing packages on SLF7 (Scientific Linux 7):
+* Default package.
+* Updated package versions from red hat software collections.
+* .rpm from a products website. This is probably the easiest solution.
+
+All these three processes are installed with `yum` command (yellowdow updater, modified). SLF7 has an old kernel and packages.  It is selected to be stable.  You need to find the version you need. When you are issuing system commands (like yum) don't activate a python environment.  You want the system tools to use the system python version.
+
+By the time this instructions are being written, InfluxDB is already present on the redhat repo located in `/etc/yum.repos.d`. 
+
+```bash
+yum install influxdb
+```
+<img width="1180" alt="image" src="https://github.com/rvizarreta/2x2_SlowControlsDisplay/assets/34606228/9ffced33-a4aa-47bf-8f54-f5b9098af47b">
+
+Now we need to start InfluxDB on the server. To do this we need to be root user. If you are just type `ksu` and you get root privileges as root user. Then, to start InfluxDB do:
+
+```bash
+systemctl enable influxd
+systemctl start influxd
+```
+
+You can also check the status of the server by:
+
+```bash
+systemctl status influxd
+```
+
 ## Important concepts:
 * **Bucket:** Named location where the time-series database is stored. It is defined to be a database + retention policy. A bucket looks like this:
 
