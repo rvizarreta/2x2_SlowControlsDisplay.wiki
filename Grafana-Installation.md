@@ -35,7 +35,7 @@ You can also check the status of the server by:
 systemctl status grafana-server
 ```
 
-That's it! Now just open a noVNC browser and use port 3000 to access to the login page:
+That's it! Now just open a [noVNC browser](https://github.com/rvizarreta/2x2_SlowControlsDisplay/wiki/Connect-to-ArgonCube-noVNC) and use port 3000 to access to the login page:
 
 <img width="300" alt="image" src="https://github.com/rvizarreta/PhD_HEP_Repo/assets/34606228/6fa13383-f870-4299-b364-83967bf942f5">
 
