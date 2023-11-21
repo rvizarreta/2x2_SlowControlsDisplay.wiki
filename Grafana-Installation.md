@@ -8,25 +8,37 @@ Open-source interactive analytics and interactive visualization web application 
  * _Extend:_ Many of dashboards and plugins available. 
 * _Collaboration:_ Share options available.
 
-First I installed GRAFANA following this [link](https://grafana.com/docs/grafana/latest/setup-grafana/installation/mac/): 
+To install Grafana on the GPVM of our insterest we need to use one of the three known methods for installing packages on SLF7 (Scientific Linux 7):
+* Default package.
+* Updated package versions from red hat software collections.
+* .rpm from a products website. This is probably the easiest solution.
 
-Now, open a terminal and run the following commands (for Mac):
+All these three processes are installed with `yum` command (yellowdow updater, modified). SLF7 has an old kernel and packages.  It is selected to be stable.  You need to find the version you need. When you are issuing system commands (like yum) don't activate a python environment.  You want the system tools to use the system python version.
 
-```bash
-brew update
-brew install grafana
-```
-
-With this, we can run the following command to start Grafana:
+By the time this instructions are being written, Grafana is already present on the redhat repo located in `/etc/yum.repos.d`. 
 
 ```bash
-brew services start grafana
+yum install grafana
+```
+<img width="1075" alt="image" src="https://github.com/rvizarreta/2x2_SlowControlsDisplay/assets/34606228/a1cf2a96-2514-4452-9d7c-b0000a5328ac">
+
+Now we need to start Grafana on the server. To do this we need to be root user. If you are just type `ksu` and you get root privileges as root user. Then, to start Grafana do:
+
+```bash
+systemctl enable grafana-server
+systemctl start grafana-server
 ```
 
-Then, just go to your browser and use port 3000 to access to the login page:
+You can also check the status of the server by:
+
+```bash
+systemctl status grafana-server
+```
+
+That's it! Now just open a noVNC browser and use port 3000 to access to the login page:
 
 <img width="300" alt="image" src="https://github.com/rvizarreta/PhD_HEP_Repo/assets/34606228/6fa13383-f870-4299-b364-83967bf942f5">
 
-Grafana uses _admin_ as default username and password.
+Grafana uses _admin_ as default username and argoncube as password.
 
 Now, in order to start using all the tools from Grafana, we need to have a datasource such as InfluxDB or Prometheus.
