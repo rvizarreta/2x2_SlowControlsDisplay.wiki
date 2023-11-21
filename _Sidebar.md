@@ -9,7 +9,7 @@
 
 ### 2x2 Remote Control Implementation
 
-* [🧊 Connect to ArgonCube](https://github.com/rvizarreta/Mx2_SlowControlsDisplay/wiki/Connect-to-ArgonCube-noVMC)
+* [🧊 Connect to ArgonCube](https://github.com/rvizarreta/Mx2_SlowControlsDisplay/wiki/Connect-to-ArgonCube-noVNC)
 * [💾 Getting Started with InfluxDB](https://github.com/rvizarreta/Mx2_SlowControlsDisplay/wiki/Influx-DB)
 * [🐍 Send Data to InfluxDB Using Python](https://github.com/rvizarreta/Mx2_SlowControlsDisplay/wiki/Send-to-Influx-DB-with-Python)
 * [⚙️ Getting Started with Grafana](https://github.com/rvizarreta/Mx2_SlowControlsDisplay/wiki/Getting-Started-with-Grafana)
