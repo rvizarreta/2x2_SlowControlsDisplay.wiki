@@ -2,13 +2,13 @@ You can skip this and just follow the instructions [here](https://cdcvs.fnal.gov
 
 ## SSH to acd-srv
 
-The VNCs are computers that are always working. We will use them to monitor our slow controls for Mx2. First you need to send your kerberos ID to Geoff, he will add you to the users list. Then, and assuming you can SSH with no errors, you should be able to:
+The VNCs are computers that are always working. We will use them to monitor our slow controls for 2x2 and other stuff. Each server has its own noVNC ready to be used. First you need to send your kerberos ID to Geoff, he will add you to the users list. Then, and assuming you can SSH with no errors, you should be able to:
 
 ```bash
 ssh -J acdemo@acd-gw01.fnal.gov acdemo@acd-srv01.fnal.gov
 ```
 
-Once you are here you will be able to access all the share folders/files/scripts we have. 
+Notice that here you are connecting to the noVNC for server 01, if you want to connect to the one for other server just change the number. Once you are here you will be able to access all the share folders/files/scripts we have. 
 
 ## Connect to Argon Cube
 
