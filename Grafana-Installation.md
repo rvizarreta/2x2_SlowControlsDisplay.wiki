@@ -41,4 +41,4 @@ That's it! Now just open a noVNC browser and use port 3000 to access to the logi
 
 Grafana uses _admin_ as default username and argoncube as password.
 
-Now, in order to start using all the tools from Grafana, we need to have a datasource such as InfluxDB or Prometheus.
+Now, in order to start using all the tools from Grafana, we need to have a datasource such as [InfluxDB](https://github.com/rvizarreta/2x2_SlowControlsDisplay/wiki/Influx-DB) or Prometheus.
