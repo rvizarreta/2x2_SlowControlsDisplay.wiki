@@ -15,6 +15,18 @@ yum remove docker \
                   docker-engine
 ```
 
+If you are trying to uninstall a version that was installed using rpm, then you need to:
+
+```bash
+yum remove {package name: i.e. docker-ce-18.03.1.ce-1.el7.centos.x86_64}
+```
+
+You can see the name of packages by:
+
+```bash
+rpm -qa | grep docker
+```
+
 To install Docker we will use an .rpm package. You need to download a new file each time you want to upgrade Docker Engine.
 
 * First, download the desire docker-ce version following this link: https://download.docker.com/linux/centos/7/x86_64/stable/Packages/
