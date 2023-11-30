@@ -9,6 +9,8 @@ Or simply:
 ```bash
 docker compose up --build
 ```
+![image](https://github.com/rvizarreta/2x2_SlowControlsDisplay/assets/34606228/a428ee95-c1fa-4536-aab6-89167164fdca)
+
 ## Useful Commands
 Also, here are some useful Docker commands:
 
