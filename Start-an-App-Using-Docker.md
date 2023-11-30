@@ -11,6 +11,16 @@ docker compose up --build
 ```
 ![image](https://github.com/rvizarreta/2x2_SlowControlsDisplay/assets/34606228/a428ee95-c1fa-4536-aab6-89167164fdca)
 
+The typical workflow with Docker involves the following steps:
+
+* **Write Dockerfile:** Create a Dockerfile, which is a script that contains instructions for building a Docker image. The Dockerfile specifies the base image, necessary dependencies, environment variables, and commands to run.
+
+* **Build Image:** Use the docker build command to build an image based on the Dockerfile. This involves pulling the base image, applying the instructions from the Dockerfile, and creating layers that represent the filesystem changes.
+
+* **Run Container:** Once the image is built, you can use the docker run command to create and run a container based on that image.
+
+When you use compose file, it essentially combines the steps of building the images and running the containers into a single command. 
+
 ## Useful Commands
 Also, here are some useful Docker commands:
 
