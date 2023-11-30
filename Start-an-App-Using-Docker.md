@@ -19,7 +19,7 @@ The typical workflow with Docker involves the following steps:
 
 * **Run Container:** Once the image is built, you can use the docker run command to create and run a container based on that image.
 
-When you use compose file, it essentially combines the steps of building the images and running the containers into a single command. 
+When you use a compose file like the one we are using for backend and frontend, it essentially combines the steps of building the images and running the containers into a single command. 
 
 ## Useful Commands
 Also, here are some useful Docker commands:
