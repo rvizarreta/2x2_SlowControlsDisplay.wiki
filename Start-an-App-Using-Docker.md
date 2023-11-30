@@ -9,6 +9,7 @@ Or simply:
 ```bash
 docker compose up --build
 ```
+## Useful Commands
 Also, here are some useful Docker commands:
 
 List running containers:
