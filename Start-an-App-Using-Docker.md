@@ -1,9 +1,55 @@
+Docker Compose is a tool for managing multi-container Docker applications. It uses a YAML file (compose.yaml) to define the services, configurations, and dependencies of our application. With a simple command (docker compose up), we can start and run all your containers, making it easy to deploy and manage complex applications. For our application, we just need to do:
+
 ```bash
 docker compose build
 docker compose up
 ```
-Or
+Or simply:
 
 ```bash
 docker compose up --build
 ```
+Also, here are some useful Docker commands:
+
+List running containers:
+```bash
+docker ps
+```
+
+List all containers (including stopped ones):
+```bash
+docker ps -a
+```
+
+Stop a running container:
+```bash
+docker stop container_id
+```
+
+Remove a container:
+```bash
+docker rm container_id
+```
+
+List all Docker images:
+```bash
+docker images
+```
+
+Remove a Docker image:
+```bash
+docker rmi image_name:tag
+```
+
+Prune unused Docker objects (containers, images, networks, and volumes):
+docker system prune
+
+
+
+
+
+
+
+
+
+
