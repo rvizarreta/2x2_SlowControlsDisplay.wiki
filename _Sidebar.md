@@ -15,5 +15,5 @@
 * [⚙️ Getting Started with Grafana](https://github.com/rvizarreta/Mx2_SlowControlsDisplay/wiki/Getting-Started-with-Grafana)
 * [🦈 Getting Started with Docker](https://github.com/rvizarreta/Mx2_SlowControlsDisplay/wiki/Getting-Started-with-Docker)
 * [💻 Start an App using Docker](https://github.com/rvizarreta/Mx2_SlowControlsDisplay/wiki/Start-an-App-Using-Docker)
-* [♻️ Self-Hosted Runner](https://github.com/rvizarreta/Mx2_SlowControlsDisplay/wiki/Self-Hosted Runner
+* [♻️ Self-Hosted Runner](https://github.com/rvizarreta/Mx2_SlowControlsDisplay/wiki/Self-Hosted Runner)
 * [📖 Continuous Monitoring in DevOps](https://github.com/rvizarreta/Mx2_SlowControlsDisplay/wiki/Continuous-Monitoring-in-DevOps)
