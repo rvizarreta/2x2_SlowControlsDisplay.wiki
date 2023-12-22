@@ -21,10 +21,10 @@ The typical workflow with Docker involves the following steps:
 
 When you use a compose file like the one we are using for backend and frontend, it essentially combines the steps of building the images and running the containers into a single command. 
 
-To run this without needing to ksu (get root privilege), you need to be within the docker group. For this, a root user needs to add you by:
+To run this without needing to ksu (get root privilege), you need to be within the docker group. To see what groups you are on, just use the command `groups`. In case you are not in the docker group, a root user needs to add you by:
 
 ```bash
-sudo usermod -aG docker $USER
+usermod -aG docker $USER
 ```
 
 ## Useful Commands
