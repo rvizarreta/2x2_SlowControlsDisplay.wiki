@@ -14,6 +14,7 @@ To start the runner go to the folder `/actions-runner` and run:
 ./run.sh
 ```
 
-```bash
 To run a job in this runner, add this to your YAML file:
+```bash
+runs-on: self-hosted
 ```
