@@ -27,6 +27,11 @@ To run this without needing to ksu (get root privilege), you need to be within t
 usermod -aG docker $USER
 ```
 
+To see who is on the docker group:
+```bash
+grep '^docker:' /etc/group
+```
+
 ## Useful Commands
 Also, here are some useful Docker commands:
 
