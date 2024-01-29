@@ -42,3 +42,18 @@ That's it! Now just open a [noVNC browser](https://github.com/rvizarreta/2x2_Slo
 Grafana uses _admin_ as default username and argoncube as password.
 
 Now, in order to start using all the tools from Grafana, we need to have a datasource such as [InfluxDB](https://github.com/rvizarreta/2x2_SlowControlsDisplay/wiki/Influx-DB) or Prometheus.
+
+### Embed Display with iFrame
+
+It is possible to embed your Grafana plot on an external website (i.e. your slow controls GUI). To do this you need to ksu and go to the `/etc/grafana/grafana.ini` file. In this file just change these two settings:
+
+```bash
+allow_embedding: true
+cookie_samesite: none
+```
+
+Then you just need to restart the Grafana server by:
+
+```bash
+systemctl restart grafana-server
+```
