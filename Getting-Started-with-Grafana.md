@@ -45,6 +45,8 @@ Now, in order to start using all the tools from Grafana, we need to have a datas
 
 ### Embed Display with iFrame
 
+From: https://community.grafana.com/t/dashboard-using-iframe-not-opening-in-web-broweser-window/19304
+
 It is possible to embed your Grafana plot on an external website (i.e. your slow controls GUI). To do this you need to ksu and go to the `/etc/grafana/grafana.ini` file. In this file just change these two settings:
 
 ```bash
