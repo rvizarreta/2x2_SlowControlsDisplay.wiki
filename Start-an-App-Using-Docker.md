@@ -68,7 +68,17 @@ docker rmi image_name:tag
 Prune unused Docker objects (containers, images, networks, and volumes):
 docker system prune
 
+We can also look into the file structure of a docker image by:
 
+```bash
+docker exec <container_name> ls /
+```
+
+You can also see the contents of a specific file by
+
+```bash
+docker exec <container_name> cat /path/to/file
+```
 
 
 
