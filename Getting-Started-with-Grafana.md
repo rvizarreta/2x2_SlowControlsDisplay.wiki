@@ -22,6 +22,17 @@ yum install grafana
 ```
 <img width="1075" alt="image" src="https://github.com/rvizarreta/2x2_SlowControlsDisplay/assets/34606228/a1cf2a96-2514-4452-9d7c-b0000a5328ac">
 
+(FOR ALMA LINUX 9) In this case we can install it on a similar way because it is available via yum. To see it first you need to display all the available versions using:
+
+```bash
+yum provides grafana
+```
+Then you choose the one you want to install and do:
+
+```bash
+sudo yum install grafana-9.2.10-7.el9_3.alma.1.x86_64
+```
+
 Now we need to start Grafana on the server. To do this we need to be root user. If you are just type `ksu` and you get root privileges as root user. Then, to start Grafana do:
 
 ```bash
