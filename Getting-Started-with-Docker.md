@@ -37,14 +37,27 @@ Now that we have the .rpm in place, install all docker dependencies following th
 ```bash
 sudo yum install /path/to/package.rpm
 ```
+
+(FOR ALMA LINUX 9) In this case we won't be able to install docker because of strange issues. At Fermilab we can use podman, an open source tool available for AL9 that we install using yum. To see it first you need to display all the available versions using:
+
+```bash
+yum provides podman
+```
+Then you choose the one you want to install and do:
+
+```bash
+sudo yum install podman-2:4.6.1-7.el9_3.x86_64
+```
+
+
 Now Docker is installed but not started. To start just run:
 
 ```bash
-systemctl start docker
+systemctl start podman
 ```
 
 You can also verify that Docker is running by:
 ```bash
-docker run hello-world
+podman run hello-world
 ```
-You have now successfully installed and started Docker Engine.
+You have now successfully installed and started Docker (Podman) Engine.
