@@ -17,6 +17,19 @@ yum install influxdb
 ```
 <img width="1180" alt="image" src="https://github.com/rvizarreta/2x2_SlowControlsDisplay/assets/34606228/9ffced33-a4aa-47bf-8f54-f5b9098af47b">
 
+(FOR ALMA LINUX 9) In this case we first need to download it. To do this we only copy the script on the Red Hat & CentOS section [here](https://docs.influxdata.com/influxdb/v1/introduction/install/?t=Red+Hat+%26amp%3B+CentOS). 
+
+To see it first you need to display all the available versions using:
+
+```bash
+yum provides influxdb
+```
+Then you choose the one you want to install and do:
+
+```bash
+sudo yum install influxdb-1.8.10-1.x86_64
+```
+
 Now we need to start InfluxDB on the server. To do this we need to be root user. If you are just type `ksu` and you get root privileges as root user. Then, to start InfluxDB do:
 
 ```bash
