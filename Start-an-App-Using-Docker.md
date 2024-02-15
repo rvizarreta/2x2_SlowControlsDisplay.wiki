@@ -32,6 +32,14 @@ To see who is on the docker group:
 grep '^docker:' /etc/group
 ```
 
+### Podman Usage
+In case you use podman (as we do on AL9), you need to allow rootless access by changing the `/etc/containers/storage.conf` configuration file. You just need to uncomment and change this line:
+
+```bash
+rootless_storage_path = "/var/lib/user/$USER/containers/storage"
+```
+The reason behind this is described [here](https://www.redhat.com/sysadmin/nfs-rootless-podman), but essentially containers are now stored out of the NFS area on /var due to issues with the NFS file system.
+
 ## Useful Commands
 Also, here are some useful Docker commands:
 
