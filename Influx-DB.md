@@ -99,6 +99,9 @@ Select with filter
 select * from cpu where host='node 2'
 select * from cpu where time >= now() - 5m
 ```
-
+To make a backup of a database to influx you just need to do:
+```bash
+influxd backup -database module1_mpod1 /home/acd/acdcs/SlowControls2x2/DataLake/
+```
 
 
