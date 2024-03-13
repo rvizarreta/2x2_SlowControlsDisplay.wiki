@@ -61,3 +61,45 @@ You can also verify that Docker is running by:
 podman run hello-world
 ```
 You have now successfully installed and started Docker (Podman) Engine.
+
+## Download images from the docker repo
+We can also download images from the internet ready to be used using a `docker-compose.yml` file:
+
+```bash
+version: '3'
+
+services:
+  influxdb:
+    image: influxdb:1.8.10
+    container_name: acd-daq05-influxdb
+    ports:
+      - "18086:8086"
+    networks:
+      - acd-daq05-network
+    volumes:
+      - /data/influxdb:/var/lib/influxdb
+
+networks:
+  acd-daq05-network:
+    external: true
+```
+
+This file will create an image from an online repository, giving a specific name to the container and mounting a volume to backup data.
+
+We will need to create a network:
+
+```bash
+podman network create acd-daq05-network
+```
+
+Then we can just run the compose file:
+
+```bash
+podman-compose up -d
+```
+
+Also, we can run commands on the container image by:
+
+```bash
+podman exec -it acd-daq05-influx influx
+```
