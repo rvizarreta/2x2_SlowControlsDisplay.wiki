@@ -103,3 +103,9 @@ Also, we can run commands on the container image by:
 ```bash
 podman exec -it acd-daq05-influx influx
 ```
+
+We can also open a shell inside the container by:
+
+```bash
+podman exec -it acd-daq05-influxdb /bin/bash
+```
