@@ -17,3 +17,4 @@
 * [💻 Start an App using Docker](https://github.com/rvizarreta/Mx2_SlowControlsDisplay/wiki/Start-an-App-Using-Docker)
 * [♻️ Self Hosted Runner](https://github.com/rvizarreta/Mx2_SlowControlsDisplay/wiki/Self-Hosted-Runner)
 * [📖 Continuous Monitoring in DevOps](https://github.com/rvizarreta/Mx2_SlowControlsDisplay/wiki/Continuous-Monitoring-in-DevOps)
+* [📺 Setting up a VNC server and client](https://github.com/rvizarreta/Mx2_SlowControlsDisplay/wiki/Setting-up-a-VNC-server-and-client)
