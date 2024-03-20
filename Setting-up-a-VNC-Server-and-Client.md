@@ -38,6 +38,15 @@ vncserver :{ID_YOU_CHOOSED} -name {KERBEROS_PRINCIPAL} -depth 24 -geometry 1920x
 vncpasswd
 ```
 
+5. If you want to stop the VNC server first we need to list all the processes containing Xvnc:
+
+```bash
+ps aux | grep Xvnc
+```
+<img width="1401" alt="image" src="https://github.com/rvizarreta/2x2_SlowControlsDisplay/assets/34606228/c479d0b3-0b54-46fc-8bbf-303d6dce56ed">
+
+Then just kill it by `kill {PID}`
+
 ## SETTING UP A VNC CLIENT (macOS only)
 
 Now let's connect to the VNC server we just created from our local macOS computer.
@@ -55,4 +64,12 @@ ssh -v -f -KXY -N -L {ANY_LOCAL_PORT}:localhost:{5900 + ID} {KERBEROS_PRINCIPAL}
 
 3. That's it! Now you can start using the vnc session remotely. 
 
+4. If you want to stop the vnc client you can first look for all the processes running on the port:
+
+```bash
+lsof -i :{PORT_NUMBER}
+```
+<img width="726" alt="image" src="https://github.com/rvizarreta/2x2_SlowControlsDisplay/assets/34606228/79d6dd3d-7142-4cc9-8409-fd46c6d83f6b">
+
+Then just kill it by `kill {PID}`
 
