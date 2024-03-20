@@ -53,6 +53,6 @@ ssh -v -f -KXY -N -L {ANY_LOCAL_PORT}:localhost:{5900 + ID} {KERBEROS_PRINCIPAL}
 
 ![image](https://github.com/rvizarreta/2x2_SlowControlsDisplay/assets/34606228/dfbba0d7-3931-4647-bca7-7efadf2d248a)
 
-
+3. That's it! Now you can start using the vnc session remotely. 
 
 
