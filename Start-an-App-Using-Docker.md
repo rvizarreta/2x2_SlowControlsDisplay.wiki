@@ -73,12 +73,14 @@ Remove a Docker image:
 docker rmi image_name:tag
 ```
 
-Prune unused Docker objects (containers, images, networks, and volumes):
-docker system prune
-
 Remove stopped containers:
 ```bash
 podman rm $(podman ps -a -q)
+```
+
+Prune unused Docker objects (containers, images, networks, and volumes):
+```bash
+docker system prune
 ```
 
 We can also look into the file structure of a docker image by:
