@@ -109,3 +109,9 @@ We can also open a shell inside the container by:
 ```bash
 podman exec -it acd-daq05-influxdb /bin/bash
 ```
+
+## Install Podman for the first time
+In case you are installing podman on a server, you can follow these instructions: https://podman.io/docs/installation
+
+<img width="1019" alt="image" src="https://github.com/rvizarreta/2x2_SlowControlsDisplay/assets/34606228/f8f6c9b4-bf72-40b2-ad37-361d4c2cab1d">
+
