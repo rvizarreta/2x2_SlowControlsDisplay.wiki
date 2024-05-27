@@ -94,7 +94,18 @@ You can also see the contents of a specific file by
 ```bash
 docker exec <container_name> cat /path/to/file
 ```
+You can also print the log files in the background using:
 
+```bash
+nohup podman logs -f <container name> >> logs.txt 2>&1 &
+```
+
+Then you can get the background process and kill it if required:
+
+```bash
+ps aux | grep 'podman logs -f '
+kill <process number>
+```
 
 
 
